@@ -1,8 +1,8 @@
 # Aurora Sheet Curling
 
 ![make.fun bounty](https://make.fun/badge/best-curling-game-20261228-2125.svg)
-![rank](https://make.fun/badge/best-curling-game-20261228-2125/{owner}/{repo}/rank.svg)
-![reward](https://make.fun/badge/best-curling-game-20261228-2125/{owner}/{repo}/reward.svg)
+![rank](https://make.fun/badge/best-curling-game-20261228-2125/seuhif/makefun-curling-game/rank.svg)
+![reward](https://make.fun/badge/best-curling-game-20261228-2125/seuhif/makefun-curling-game/reward.svg)
 
 A complete curling match against the Aurora AI skip, played on an
 aurora-lit rink seen from above. Built for the
